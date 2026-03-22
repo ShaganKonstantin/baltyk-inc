@@ -1,0 +1,31 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+    color: aqua;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background: linear-gradient(135deg, hsl(223, 23%, 15%), #764ba2 100%);
+}
+
+header {
+    text-align: center;
+    background: rgba(255, 255, 255, 0.1);
+    padding: 2rem;
+}
+
+main {
+    flex: 1;
+    padding: 2rem;
+}
+
+footer {
+    background: #333;
+    padding: 2rem;
+    text-align: center;
+}
